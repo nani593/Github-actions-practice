@@ -2,7 +2,7 @@ name: Python CI Pipeline
 on:
   push:
 jobs:
-  python pipeline:
+  python-pipeline:
     runs-on: ubuntu-22.04
     steps:
       - name: checkout code
