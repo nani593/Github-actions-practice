@@ -1,0 +1,21 @@
+# #Mapping key: value
+# api: Student
+
+# #list
+# branches = ["main", "dev", "uat", "beta"]
+
+# branches:
+#   - main
+#   - dev
+#   - uat
+
+# #Scalar
+# name: "Narayana"
+# session: 2
+# enable: true
+# description: null
+
+# # multi line
+# run: |
+#   echo "This is session 2"
+#   echo "This is your practical
